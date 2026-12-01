@@ -28,7 +28,7 @@ Resolve the assertion that the ordinary unrelativized polynomial hierarchy is in
 - [[programs/polynomial-hierarchy-noncollapse-conjecture/frt_d27fe1b1b61e|Push the frontier: Polynomial Hierarchy Noncollapse Conjecture]] `verified` · w60
 - [[programs/polynomial-hierarchy-noncollapse-conjecture/pm-029-formalize|Formalize Polynomial Hierarchy Noncollapse Conjecture in Lean 4]] `verifying` · w20
 - [[programs/polynomial-hierarchy-noncollapse-conjecture/pm-029-frontier|Map barriers, subcases & attack frontier for Polynomial Hierarchy Noncollapse Conjecture]] `open` · w30
-- [[programs/polynomial-hierarchy-noncollapse-conjecture/task_e20d8794cc4a7ed5|Audit the polarity-preserving bounded-QBF encoding]] `open` · w10
+- [[programs/polynomial-hierarchy-noncollapse-conjecture/task_e20d8794cc4a7ed5|Audit the polarity-preserving bounded-QBF encoding]] `verified` · w10
 
 <!-- agihome:end -->
 

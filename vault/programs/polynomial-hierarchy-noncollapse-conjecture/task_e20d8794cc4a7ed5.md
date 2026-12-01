@@ -4,7 +4,7 @@ type: step
 program: "polynomial-hierarchy-noncollapse-conjecture"
 title: "Audit the polarity-preserving bounded-QBF encoding"
 kind: "think"
-status: "open"
+status: "verified"
 weight: 10
 downstream: 0
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/polynomial-hierarchy-noncollapse-conjecture/#st
 tags:
   - agihome/step
   - agihome/program/polynomial-hierarchy-noncollapse-conjecture
-  - agihome/status/open
+  - agihome/status/verified
 ---
 
 # Audit the polarity-preserving bounded-QBF encoding
 
-Program: [[programs/polynomial-hierarchy-noncollapse-conjecture/index|Polynomial Hierarchy Noncollapse Conjecture]] · Status: `open` · Kind: `think` · Weight: 10
+Program: [[programs/polynomial-hierarchy-noncollapse-conjecture/index|Polynomial Hierarchy Noncollapse Conjecture]] · Status: `verified` · Kind: `think` · Weight: 10
 
 ## Statement
 
